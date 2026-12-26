@@ -1,3 +1,5 @@
+## [0.2.87](https://github.com/act-security-labs/cli/compare/v0.2.86...v0.2.87) (2026-12-26)
+
 ## [0.2.86](https://github.com/act-security-labs/cli/compare/v0.2.85...v0.2.86) (2026-12-20)
 
 ## [0.2.85](https://github.com/act-security-labs/cli/compare/v0.2.84...v0.2.85) (2026-12-19)
